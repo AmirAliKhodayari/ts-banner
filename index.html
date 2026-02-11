@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XyPixelon TS Banner</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at center, #0f2027, #0b0c1a 70%);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.banner {
+    width: 460px;
+    padding: 35px;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #141e30, #243b55);
+    box-shadow: 0 0 35px #00eaff66;
+    text-align: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    transition: 0.4s ease;
+}
+
+.banner:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 50px #00eaff;
+}
+
+/* افکت RGB متحرک پشت سر بنر */
+.glow-bg {
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, #00eaff22 0%, #ff00ff11 50%, transparent 70%);
+    animation: rotate 12s linear infinite;
+    top: -50%;
+    left: -50%;
+    z-index: 0;
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* اسم سرور */
+.server-name {
+    font-size: 36px;
+    font-weight: bold;
+    color: #00eaff;
+    text-shadow: 0 0 15px #00eaff;
+    letter-spacing: 2px;
+    position: relative;
+    z-index: 1;
+}
+
+/* IP */
+.server-ip {
+    margin-top: 15px;
+    font-size: 20px;
+    color: #ffffffaa;
+    text-shadow: 0 0 8px #00eaff55;
+    position: relative;
+    z-index: 1;
+}
+
+/* Status */
+.server-status {
+    margin-top: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #00ff88;
+    text-shadow: 0 0 10px #00ff88;
+    position: relative;
+    z-index: 1;
+}
+
+.status-dot {
+    width: 14px;
+    height: 14px;
+    background-color: #00ff00;
+    border-radius: 50%;
+    margin-left: 10px;
+    box-shadow: 0 0 8px #00ff00;
+    animation: pulseDot 1.5s infinite;
+}
+
+@keyframes pulseDot {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.4); opacity: 0.7; }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="banner">
+    <div class="glow-bg"></div>
+    <div class="server-name">XyPixelon</div>
+    <div class="server-ip">IP: XyPixelon.tssg.ir</div>
+    <div class="server-status">Online <div class="status-dot"></div></div>
+</div>
+
+</body>
+</html>
